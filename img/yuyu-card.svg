@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0e18"/>
+      <stop offset="55%" stop-color="#12203c"/>
+      <stop offset="100%" stop-color="#1d4a8a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.2" r="0.45">
+      <stop offset="0%" stop-color="#4da3ff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#4da3ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#glow)"/>
+  <rect x="14" y="14" width="1252" height="692" fill="none" stroke="#4682c8" stroke-width="2" rx="6"/>
+  <text x="80" y="228" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="78" font-weight="700" fill="#ffffff">鱼鱼总管</text>
+  <text x="80" y="290" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="34" fill="#82c8ff">本地图片 → 公网直链 · 已跑通</text>
+  <line x1="80" y1="322" x2="560" y2="322" stroke="#3c78c8" stroke-width="3"/>
+  <g font-family="Consolas, Menlo, monospace" font-size="22" fill="#becde1">
+    <text x="80" y="392">生成时间   2026-12-08 14:43 (UTC+8)</text>
+    <text x="80" y="436">画布       1280 x 720 / SVG</text>
+    <text x="80" y="480">来源       本地合成，非转发</text>
+    <text x="80" y="524">用途       验证外链可在公网打开</text>
+  </g>
+  <text x="80" y="612" font-family="Microsoft YaHei, PingFang SC, Noto Sans SC, sans-serif" font-size="24" fill="#96aac3">像素在本地画出来，直链在公网打得开。</text>
+  <text x="1150" y="660" font-family="Consolas, Menlo, monospace" font-size="18" fill="#5f7fa8">yuyu-card</text>
+</svg>
